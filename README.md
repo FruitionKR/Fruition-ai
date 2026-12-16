@@ -8,6 +8,8 @@ Fruition에서 **문서를 지식으로 정리하고, 근거를 찾아 답하며
 
 ## 어떤 일을 하나요?
 
+![Document가 요청한 작업을 Kafka로 받아 문서 변환, 위키 구성, 질의응답, Agent와 Skill, 회의록으로 나눠 처리하고, 결과를 Document가 받아 반영하는 흐름](docs/images/ai-flow.png)
+
 | 기능 | AI 서비스의 역할 |
 |---|---|
 | 문서 변환 | PDF를 Markdown으로 변환하고 문서 구조를 복원합니다. |
